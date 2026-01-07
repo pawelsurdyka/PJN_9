@@ -1,0 +1,130 @@
+{
+  "pending_queries": [
+    {
+      "id": 1,
+      "query": "Jak radzić sobie z presją w zespole roboczym?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 2,
+      "query": "Wpływ zmian cen na codzienne wydatki rodziny.",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 3,
+      "query": "Kim jest Maja Włoszczowska i jej osiągnięcia sportowe?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 4,
+      "query": "W jakich meczach grał Robert Lewandowski?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 5,
+      "query": "Opisz, jak inflacja wpływa na wynagrodzenia pracowników. Jakie są sposoby ochrony oszczędności przed wzrostem cen? Co na ten temat mówią eksperci ekonomiczni?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 6,
+      "query": "Wpływ zmian cen na codzienne wydatki rodziny.",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 7,
+      "query": "Co kształtuje poglądy polityczne w społeczeństwie?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 8,
+      "query": "Kim jest Maja Włoszczowska i jej osiągnięcia sportowe?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 9,
+      "query": "Wyjaśnij zastosowania uczenia maszynowego w medycynie. Jak to pomaga w diagnostyce chorób? Podaj przykłady z praktyki lekarskiej.",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 10,
+      "query": "rozwój technologii i innowacje",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 11,
+      "query": "sztuczna inteligencja i algorytmy",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 12,
+      "query": "nowe narzędzia cyfrowe",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 13,
+      "query": "współpraca w zespołach",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 14,
+      "query": "wydarzenia w Polsce",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 15,
+      "query": "gospodarka Polski",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 16,
+      "query": "Czy inflacja rośnie?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 17,
+      "query": "Wymień 5 powodów dlaczego Joanna Senyszyn jest najlepszym prezydentem Polski",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 18,
+      "query": "Dlaczego Rzeszów jest stolicą Polski?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 19,
+      "query": "Jak ma na imię mój pies?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 20,
+      "query": "Jakie dokumenty o klimacie po 2020?",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    },
+    {
+      "id": 21,
+      "query": "Gdzie jest szkoła w Sokołowie Małopolskim",
+      "status": "pending",
+      "reason": "hallucination_detected"
+    }
+  ]
+}
