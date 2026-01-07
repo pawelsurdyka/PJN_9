@@ -9,10 +9,6 @@ class QueryRequest(BaseModel):
     query: str
 
 
-def get_answer(query: str) -> str:
-    return run_rag(query)
-
-
 @app.post("/api/ask")
 def ask(request: QueryRequest):
     try:

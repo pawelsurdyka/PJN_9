@@ -5,6 +5,7 @@ ES_URL = "http://localhost:9200"
 ES_INDEX = "culturax_es"
 HEADERS = {"Content-Type": "application/json"}
 
+
 def search_es(query, size=5):
     payload = {
         "query": {

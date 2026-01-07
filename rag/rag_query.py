@@ -41,7 +41,7 @@ def run_rag(user_query):
 
     return answer + "\n pytania doprecyzujące: \n" + generate_clarification(user_query)
 
-
+# Uwaga, długo się liczy
 if __name__ == "__main__":
     test_queries = [
         # "Jak pokonać kryzys zaufania?",

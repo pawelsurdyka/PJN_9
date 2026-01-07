@@ -27,6 +27,7 @@ def save_to_memory(query, reason="low_confidence"):
     with open(MEMORY_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
+
 def get_pending():
     if not os.path.exists(MEMORY_FILE): return []
     with open(MEMORY_FILE, "r") as f:
